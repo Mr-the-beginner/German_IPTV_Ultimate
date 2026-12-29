@@ -1,0 +1,809 @@
+# #######START OF FILE######## #
+#EXTM3U
+# A
+#EXTINF:-1 radio="true",Absolut Radio
+https://absolut-top.live-sm.absolutradio.de/absolut-top/stream/mp3
+
+#EXTINF:-1 radio="true",Absolut relax
+https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/mp3
+
+#EXTINF:-1 radio="true",antenne 1
+http://stream.antenne1.de/a1stg/livestream2.mp3
+
+#EXTINF:-1 radio="true",ANTENNE BAYERN
+http://mp3channels.webradio.antenne.de:80/antenne
+
+#EXTINF:-1 radio="true",Antenne Brandenburg
+https://dispatcher.rndfnk.com/rbb/antennebrandenburg/live/mp3/mid
+
+#EXTINF:-1 radio="true",ANTENNE THÜRINGEN
+http://stream.antennethueringen.de/live/mp3-192
+
+#EXTINF:-1 radio="true",AntenneSaar
+http://streaming01.sr-online.de/antennesaar_2.m3u
+# B
+#EXTINF:-1 radio="true",BR24
+https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 1 Mittel- und Oberfranken
+https://dispatcher.rndfnk.com/br/br1/franken/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 1 Mainfranken
+https://dispatcher.rndfnk.com/br/br1/mainfranken/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 1 Oberbayern
+https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 1 Niederbayern und Oberpfalz
+https://dispatcher.rndfnk.com/br/br1/nbopf/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 1 Schwaben
+https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 2
+https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
+
+#EXTINF:-1 radio="true",Bayern 3
+https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+
+#EXTINF:-1 radio="true",bigFM
+https://stream.bigfm.de/deutschland/aac-128
+
+#EXTINF:-1 radio="true",BlackBeats.FM
+http://blackbeats.fm/listen.m3u
+
+#EXTINF:-1 radio="true",BR Heimat
+https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid
+
+#EXTINF:-1 radio="true",BR-Klassik
+https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high
+
+#EXTINF:-1 radio="true",Bremen Eins
+https://dispatcher.rndfnk.com/rb/bremeneins/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",Bremen Zwei
+https://dispatcher.rndfnk.com/rb/bremenzwei/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",Bremen Vier
+https://dispatcher.rndfnk.com/rb/bremenvier/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",Bremen Vier rockt
+https://icecast.radiobremen.de/rb/bremenvier/live/mp3/128/stream.mp3
+# C
+#EXTINF:-1 radio="true",Campusradio Köln (Kölncampus)
+https://live.koelncampus.com/live
+
+#EXTINF:-1 radio="true",Campusradio Paderborn (L'UniCo)
+http://icecast.l-uni.co:8001/lunico_high_mp3
+
+#EXTINF:-1 radio="true",Campusradio Bielefeld (Hertz 87.9)
+http://stream.radiohertz.de/hertz-hq.mp3
+
+#EXTINF:-1 radio="true",Campusradio Universität Duisburg-Essen (CampusFM)
+https://www.campusfm.info/stream?x=y
+
+#EXTINF:-1 radio="true",Campusradio Bochum (CT das radio)
+http://live.ctdasradio.de:8008/web-playlist
+
+#EXTINF:-1 radio="true",Campusradio Regensburg (Studentenfunk)
+https://studentenfunk.out.airtime.pro/studentenfunk_a#
+
+#EXTINF:-1 radio="true",Campusradio Siegen (radius921)
+http://141.99.154.10:8002/;
+
+#EXTINF:-1 radio="true",Campusradio Ilmenau
+https://stream.radio-hsf.de/hsf.mp3
+# D
+#EXTINF:-1 radio="true",DASDING
+https://dispatcher.rndfnk.com/swr/dasding/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",DELUXE EASY
+https://audiostreams.deluxemusic.tv/easy/mp3-192
+
+#EXTINF:-1 radio="true",DELUXE LOUNGE RADIO
+https://audiostreams.deluxemusic.tv/lounge/mp3-192
+
+#EXTINF:-1 radio="true",DELUXE MUSIC RADIO
+https://audiostreams.deluxemusic.tv/music/mp3-192
+
+#EXTINF:-1 radio="true",Deutschlandfunk
+https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac
+
+#EXTINF:-1 radio="true",Deutschlandfunk Kultur
+https://st02.sslstream.dlf.de/dlf/02/high/aac/stream.aac
+
+#EXTINF:-1 radio="true",Deutschlandfunk Nova
+https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac
+
+#EXTINF:-1 radio="true",Deutschlandradio Dokumente und Debatten
+https://st04.sslstream.dlf.de/dlf/04/high/aac/stream.aac
+
+#EXTINF:-1 radio="true",DIE NEUE 107.7
+http://dieneue1077.cast.addradio.de/dieneue1077/simulcast/high/stream.mp3
+
+#EXTINF:-1 radio="true",,domradio.de
+https://dom.audiostream.io/domradio/1000/mp3/128/domradio-rp.mp3
+
+#EXTINF:-1 radio="true",DONAU 3 FM
+https://frontend.streamonkey.net/donau3fm-live/stream/mp3
+# E
+#EXTINF:-1 radio="true",egoFM
+http://mp3ad.egofm.c.nmdn.net/ps-egofm_192/livestream.mp3
+
+#EXTINF:-1 radio="true",ERF Plus
+https://stream.erf.de/erfplus.m3u
+
+#EXTINF:-1 radio="true",ERF Jess
+https://stream.erf.de/erfpop.m3u
+
+#EXTINF:-1 radio="true",eldoradio
+http://sender.eldoradio.de:8000/128.mp3
+# F
+#EXTINF:-1 radio="true",ffn
+https://player.ffn.de/radioffn.mp3
+
+#EXTINF:-1 radio="true",FluxFM
+http://streams.fluxfm.de/live/mp3-320/audio/
+
+#EXTINF:-1 radio="true",Freundesdienst
+http://radiofd.ice.infomaniak.ch/radiofd.mp3
+
+#EXTINF:-1 radio="true",Fritz
+https://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid
+# G
+# H
+#EXTINF:-1 radio="true",harmony.fm
+https://mp3.harmonyfm.de/harmonyfm/hqlivestream.mp3
+
+#EXTINF:-1 radio="true",HBR
+https://stream1.radiohbr.de:80/stream.mp3
+
+#EXTINF:-1 radio="true",hcjb
+http://segenswelle.de/hcjb
+
+#EXTINF:-1 radio="true",HIT RADIO FFH
+http://mp3.ffh.de/radioffh/hqlivestream.mp3
+
+#EXTINF:-1 radio="true",hr-info
+https://dispatcher.rndfnk.com/hr/hrinfo/live/mp3/high
+
+#EXTINF:-1 radio="true",hr1
+https://dispatcher.rndfnk.com/hr/hr1/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",hr2-kultur
+https://dispatcher.rndfnk.com/hr/hr2/live/mp3/256/stream.mp3
+
+#EXTINF:-1 radio="true",hr3
+https://dispatcher.rndfnk.com/hr/hr3/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",hr4
+https://dispatcher.rndfnk.com/hr/hr4/live/mp3/128/stream.mp3
+# I
+#EXTINF:-1 radio="true",Inselradio
+https://inselradio--di--nacs-ais-lgc--02--cdn.cast.addradio.de/inselradio/live/mp3/high
+# J
+#EXTINF:-1 radio="true",JAM FM Berlin
+http://stream.jam.fm/jamfm-live/mp3-128/konsole/
+
+#EXTINF:-1 radio="true",JAM FM Black Label
+http://stream.jam.fm/jamfm-bl/mp3-128/konsole/
+
+#EXTINF:-1 radio="true",JAM FM New Music Radio
+http://stream.jam.fm/jamfm-nmr/mp3-128/konsole/
+# K
+# L
+#EXTINF:-1 radio="true",LandesWelle Thüringen
+http://stream.landeswelle.de/lwt/mp3-192
+# M
+#EXTINF:-1 radio="true",MDR AKTUELL
+http://mdr-284340-0.cast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR JUMP
+http://mdr-284320-0.cast.mdr.de/mdr/284320/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR KLASSIK
+http://mdr-284350-0.cast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR KULTUR
+http://mdr-284310-0.cast.mdr.de/mdr/284310/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR Sachsen-Anhalt
+http://avw.mdr.de/streams/284290-1_mp3_high.m3u
+
+#EXTINF:-1 radio="true",MDR SACHSEN
+http://mdr-284280-0.cast.mdr.de/mdr/284280/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR SPUTNIK
+http://mdr-284330-0.cast.mdr.de/mdr/284330/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",MDR THÜRINGEN
+http://mdr-284300-0.cast.mdr.de/mdr/284300/0/mp3/high/stream.mp3
+
+#EXTINF:-1 radio="true",Metal Only
+http://metal-only.streampanel.cloud/stream
+# N
+#EXTINF:-1 radio="true",N-JOY
+https://dispatcher.rndfnk.com/ndr/njoy/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR 1 Niedersachsen
+https://dispatcher.rndfnk.com/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR 1 Radio MV
+https://dispatcher.rndfnk.com/ndr/ndr1radiomv/schwerin/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR 1 Welle Nord
+https://dispatcher.rndfnk.com/ndr/ndr1wellenord/kiel/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR 2
+https://dispatcher.rndfnk.com/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR 90.3
+https://dispatcher.rndfnk.com/ndr/ndr903/hamburg/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR Blue
+https://dispatcher.rndfnk.com/ndr/ndrblue/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR Info
+https://dispatcher.rndfnk.com/ndr/ndrinfo/niedersachsen/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR Info Spezial
+https://dispatcher.rndfnk.com/ndr/ndrinfospezial/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR kultur
+https://dispatcher.rndfnk.com/ndr/ndrkultur/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",NDR Schlager
+https://dispatcher.rndfnk.com/ndr/ndrschlager/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",nice
+https://sd-radio.nice-radiotv.de
+# O
+#EXTINF:-1 radio="true",oldenburg eins
+http://radio.oeins.de:8000/oeins
+
+#EXTINF:-1 radio="true",Ostseewelle HIT-RADIO
+http://mp3.ostseewelle.c.nmdn.net/ostseewellelive/livestream.mp3
+# P
+#EXTINF:-1 radio="true",planet radio
+http://mp3.planetradio.de/planetradio/hqlivestream.mp3
+# Q
+# R
+#EXTINF:-1 radio="true",Radio 7 DAB
+https://streams.radio7.de/dab/aac-128/
+
+#EXTINF:-1 radio="true",Radio 90.1
+http://mp3.radiomg.c.nmdn.net/radiomg/livestream.mp3
+
+#EXTINF:-1 radio="true",radio B2
+https://stream.schlagerradio.de/b2-schlagerradio-national/mp3-192/?ref=f0d1
+
+#EXTINF:-1 radio="true",RADIO BOB! national
+https://streams.radiobob.de/bob-national/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! NRW
+https://streams.radiobob.de/live-nrw-mitte/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Schleswig-Holstein
+https://streams.radiobob.de/bob-shlive/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Hessen
+https://streams.radiobob.de/bob-live/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Metal
+https://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Alternative Rock
+https://streams.radiobob.de/bob-alternative/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Classic Rock
+https://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Country
+https://streams.radiobob.de/country/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Blues
+https://streams.radiobob.de/blues/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! College Rock
+https://streams.radiobob.de/collegerock/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Emo
+https://streams.radiobob.de/emo/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Christmas Rock
+https://streams.radiobob.de/bob-christmas/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! ACDC
+https://streams.radiobob.de/bob-acdc/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Deutschrock
+https://streams.radiobob.de/bob-deutsch/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Wacken
+https://streams.radiobob.de/bob-wacken/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Grunge
+https://streams.radiobob.de/bob-grunge/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! 70er Rock
+https://streams.radiobob.de/70errock/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! 80er Rock
+https://streams.radiobob.de/bob-80srock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! 90er Rock
+https://streams.radiobob.de/bob-90srock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! 2000er Rock
+https://streams.radiobob.de/2000er/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Hardrock
+https://streams.radiobob.de/bob-hardrock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Metalcore
+https://streams.radiobob.de/metalcore/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Metallica
+https://streams.radiobob.de/metallica/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Tobias Sammet Rockshow
+https://streams.radiobob.de/sammet/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! The Boss Hoss
+https://streams.radiobob.de/bosshoss/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Fury in the Slaughterhouse
+https://streams.radiobob.de/fury/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Donots
+https://streams.radiobob.de/donots/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Mittelalter Rock
+https://streams.radiobob.de/mittelalter/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Symphonic Metal
+https://streams.radiobob.de/symphmetal/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Punk
+https://streams.radiobob.de/bob-punk/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Prog-Rock
+https://streams.radiobob.de/progrock/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Power Metal
+https://streams.radiobob.de/powermetal/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Kuschelrock
+https://streams.radiobob.de/bob-kuschelrock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Death Metal
+https://streams.radiobob.de/deathmetal/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Rockparty
+https://streams.radiobob.de/rockparty/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Southern Rock
+https://streams.radiobob.de/southernrock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Der Dunkle Parabelritter
+https://streams.radiobob.de/ritter/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Newcomer
+https://streams.radiobob.de/newcomer/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Gothic Rock
+https://streams.radiobob.de/gothic/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Best of Rock
+https://streams.radiobob.de/bob-bestofrock/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Festival
+https://regiocast.streamabc.net/regc-radiobobfestival4791239-mp3-192-1869588
+
+#EXTINF:-1 radio="true",RADIO BOB! Folk Rock
+https://streams.radiobob.de/folkrock/mp3-192/streams.radiobob.de/
+
+#EXTINF:-1 radio="true",RADIO BOB! Unplugged
+https://streams.radiobob.de/bob-chillout/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Rockabilly
+https://streams.radiobob.de/blues/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Harte Saite
+https://streams.radiobob.de/bob-hartesaite/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Singer-Songwriter
+https://streams.radiobob.de/bob-singersong/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Queen Stream
+https://streams.radiobob.de/bob-queen/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Rock Hits
+https://streams.radiobob.de/bob-rockhits/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",RADIO BOB! Motörhead
+https://streams.radiobob.de/motoerhead/mp3-192/mediaplayer/
+
+#EXTINF:-1 radio="true",RADIO BOB! Rock Oldies
+https://streams.radiobob.de/rockoldies/mp3-192/mediaplayer
+
+#EXTINF:-1 radio="true",Radio Brocken
+http://stream.radiobrocken.de/live/mp3-256
+
+#EXTINF:-1 radio="true",RADIO ENERGY Sachsen
+http://nrj.de/sachsen
+
+#EXTINF:-1 radio="true",RADIO ENERGY Stuttgart
+http://nrj.de/stuttgart
+
+#EXTINF:-1 radio="true",RADIO ENERGY Bremen
+http://nrj.de/bremen
+
+#EXTINF:-1 radio="true",Radio Horeb
+http://rs16.stream24.org:8000/horeb.mp3
+
+#EXTINF:-1 radio="true",Radio Paloma
+http://pool.radiopaloma.de/RADIOPALOMA.mp3
+
+#EXTINF:-1 radio="true",Radio Regenbogen
+http://streams.regenbogen.de/rr-mannheim-128-mp3
+
+#EXTINF:-1 radio="true",radio SAW
+https://stream.radiosaw.de/saw/mp3-192/radio-browser/
+
+#EXTINF:-1 radio="true",radio TOP 40
+http://stream.radiotop40.de/live/mp3-192
+
+#EXTINF:-1 radio="true",Radio TEDDY
+http://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Bayern
+http://streamtdy.ir-media-tec.com/livestream-bayern/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Berlin Brandenburg
+http://streamtdy.ir-media-tec.com/sc-brandenburg/mp3-128/web/play.com
+
+#EXTINF:-1 radio="true",Radio TEDDY Bremen
+http://streamtdy.ir-media-tec.com/sc-bremen/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Hessen
+http://streamtdy.ir-media-tec.com/sc-hessen/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Mecklenburg-Vorpommern
+http://streamtdy.ir-media-tec.com/sc-mv/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Nordrhein-Westfalen
+http://streamtdy.ir-media-tec.com/sc-nrw/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Südwest
+http://streamtdy.ir-media-tec.com/sc-rlp-bw/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Thüringen
+http://streamtdy.ir-media-tec.com/sc-thueringen/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Deutsch-Pop Nonstop
+http://streamtdy.ir-media-tec.com/deutschpop/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Gute Nacht Lieder
+http://streamtdy.ir-media-tec.com/gutenacht/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Kinder Disco
+http://streamtdy.ir-media-tec.com/disco/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Kinderlieder
+http://streamtdy.ir-media-tec.com/kinderlieder/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Kita Kabelsalat
+http://streamtdy.ir-media-tec.com/kita-kabelsalat/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Rolf Zuckowski
+http://streamtdy.ir-media-tec.com/zuckowski/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Schlager
+http://streamtdy.ir-media-tec.com/schlager/mp3-128/web/play.mp3
+
+#EXTINF:-1 tradio="true",Radio TEDDY TEDDY Cool - Bibi & Tina
+http://streamtdy.ir-media-tec.com/cool/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY TEDDY Cool - Channel 11
+http://streamtdy.ir-media-tec.com/eure-superstars/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Weihnachts-Hits
+http://streamtdy.ir-media-tec.com/xmas-hits/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",Radio TEDDY Weihnachtslieder
+http://streamtdy.ir-media-tec.com/weihnachtslieder/mp3-128/web/play.mp3
+
+#EXTINF:-1 radio="true",rbb Inforadio
+https://dispatcher.rndfnk.com/rbb/inforadio/live/mp3/mid
+
+#EXTINF:-1 radio="true",rbbKultur
+https://dispatcher.rndfnk.com/rbb/rbbkultur/live/mp3/high
+
+#EXTINF:-1 radio="true",radioeins
+https://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/mid
+
+#EXTINF:-1 radio="true",rbb 88.8
+https://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid
+
+#EXTINF:-1 radio="true",ROCK ANTENNE
+http://mp3channels.webradio.rockantenne.de/rockantenne
+
+#EXTINF:-1 radio="true",ROCK ANTENNE HEAVY-METAL
+http://stream.rockantenne.de/heavy-metal
+
+#EXTINF:-1 radio="true",Rockland Radio
+https://streams.rockland.de/dab/mp3-192/streams.rockland.de/
+
+#EXTINF:-1 radio="true",ROCKLAND.FM
+https://stream.rockland-digital.de/rockland/mp3-192/radio-browser/
+
+#EXTINF:-1 radio="true",RPR1
+http://streams.rpr1.de/rpr-koeln-128-mp3
+
+
+#EXTINF:-1 radio="true",Radio 21 Hannover
+https://radio21.streamabc.net/radio21-hannover-mp3-192-3735655
+
+#EXTINF:-1 radio="true",Radio Köln
+https://stream.lokalradio.nrw/444z7kb
+
+#EXTINF:-1 radio="true",Radio Köln 80er
+https://stream.lokalradio.nrw/444zgxt
+
+#EXTINF:-1 radio="true",Radio Köln 90er
+https://stream.lokalradio.nrw/444zkbb
+
+#EXTINF:-1 radio="true",Radio Köln 2000er
+https://stream.lokalradio.nrw/4456wvh
+
+#EXTINF:-1 radio="true",Radio Köln Deutschpop
+https://stream.lokalradio.nrw/444znpt
+
+#EXTINF:-1 radio="true",Radio Köln Love
+https://stream.lokalradio.nrw/444zwtb
+
+#EXTINF:-1 radio="true",Radio Köln Lounge
+https://stream.lokalradio.nrw/444ztft
+
+#EXTINF:-1 radio="true",Radio Köln Karneval
+https://stream.lokalradio.nrw/444zdhk
+
+#EXTINF:-1 radio="true",Radio Köln XMAS
+https://stream.lokalradio.nrw/444zr3b
+
+#EXTINF:-1 radio="true",Radio Köln Urban
+https://stream.lokalradio.nrw/44528bb
+
+#EXTINF:-1 radio="true",Radio Köln Oldie
+https://stream.lokalradio.nrw/44548n3
+
+#EXTINF:-1 radio="true",Radio Köln Rock
+https://stream.lokalradio.nrw/444zz6t
+
+#EXTINF:-1 radio="true",Radio Köln Rockclassic
+https://stream.lokalradio.nrw/44578v5
+
+#EXTINF:-1 radio="true",Radio Köln HipHop
+https://stream.lokalradio.nrw/4458c6f
+
+#EXTINF:-1 radio="true",Radio Köln Country
+https://stream.lokalradio.nrw/4457z6s
+
+#EXTINF:-1 radio="true",Radio Köln Singer
+https://stream.lokalradio.nrw/44566w7
+
+#EXTINF:-1 radio="true",Radio Köln Top40
+https://stream.lokalradio.nrw/44525xt
+
+#EXTINF:-1 radio="true",Radio Köln Dance
+https://stream.lokalradio.nrw/4456jvv
+
+#EXTINF:-1 radio="true",Radio Köln Schlager
+https://stream.lokalradio.nrw/44523kb
+
+#EXTINF:-1 radio="true",Radio Köln Sommer
+https://stream.lokalradio.nrw/4457mts
+
+#EXTINF:-1 radio="true",Radio Bollerwagen
+http://player.ffn.de/radiobollerwagen.mp3
+# S
+#EXTINF:-1 radio="true",Schlagerparadies
+https://webstream.schlagerparadies.de/schlagerparadies128.mp3
+
+#EXTINF:-1 radio="true",SR 1 Europawelle
+https://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SR 2 Kulturradio
+https://liveradio.sr.de/sr/sr2/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SR 3 Saarlandwelle
+https://liveradio.sr.de/sr/sr3/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",Sunshine Live
+http://stream.sunshine-live.de/live/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live House
+http://stream.sunshine-live.de/house/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live EDM
+http://stream.sunshine-live.de/edm/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Classics
+http://stream.sunshine-live.de/classics/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Trance
+http://stream.sunshine-live.de/trance/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Hard
+http://stream.sunshine-live.de/hard/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Techno
+http://stream.sunshine-live.de/techno/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Lounge
+http://stream.sunshine-live.de/lounge/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live 90er
+http://stream.sunshine-live.de/90er/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Festival
+http://stream.sunshine-live.de/festival/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Drum 'n' Bass
+http://stream.sunshine-live.de/dnb/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Hand's up
+http://stream.sunshine-live.de/handsup/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Mayday
+http://stream.sunshine-live.de/mayday/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Nature One
+http://stream.sunshine-live.de/natureone/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Time Warp
+http://stream.sunshine-live.de/timewarp/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Chillout
+http://stream.sunshine-live.de/relax/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live 80er
+http://stream.sunshine-live.de/80er/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live 2000er
+http://stream.sunshine-live.de/2000er/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Summer Beats
+http://stream.sunshine-live.de/sp2/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Tech House
+http://stream.sunshine-live.de/sp4/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live 90s Anthems
+http://stream.sunshine-live.de/sp5/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Charts
+http://stream.sunshine-live.de/sp6/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live After Hour
+http://stream.sunshine-live.de/sp7/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live simulcast
+http://stream.sunshine-live.de/avicii/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Vocal & Classic House
+http://stream.sunshine-live.de/vocalhouse/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Tropical House
+http://stream.sunshine-live.de/tropicalhouse/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Blue
+http://stream.sunshine-live.de/prodigy/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Focus
+http://stream.sunshine-live.de/focus/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Peaceful Beats (aka Winter Chill)
+http://stream.sunshine-live.de/winterchill/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live I am raving
+http://stream.sunshine-live.de/iamraving/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Women of Techno
+http://stream.sunshine-live.de/technoqueens/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Melodic Beats
+http://stream.sunshine-live.de/melodic-live/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Schranz
+http://stream.sunshine-live.de/amsterdam/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Ibiza
+http://stream.sunshine-live.de/ibiza/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Eurodance
+http://stream.sunshine-live.de/eurodance/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Melodic Techno
+http://stream.sunshine-live.de/melodic-techno/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Clubsound Berlin
+http://stream.sunshine-live.de/playlist1/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live Workout
+http://stream.sunshine-live.de/workout/mp3-192
+
+#EXTINF:-1 radio="true",Sunshine Live New Hits
+http://stream.sunshine-live.de/newhits/mp3-192
+
+#EXTINF:-1 radio="true",SWR1 Baden-Württemberg
+https://dispatcher.rndfnk.com/swr/swr1/bw/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SWR1 Rheinland-Pfalz
+https://dispatcher.rndfnk.com/swr/swr1/rp/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SWR2
+https://dispatcher.rndfnk.com/swr/swr2/live/mp3/256/stream.mp3
+
+#EXTINF:-1 radio="true",SWR3
+https://dispatcher.rndfnk.com/swr/swr3/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SWR4 Baden-Württemberg
+https://dispatcher.rndfnk.com/swr/swr4/bw/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",SWR4 Rheinland-Pfalz
+https://dispatcher.rndfnk.com/swr/swr4/rp/mp3/128/stream.mp3
+# T
+# U
+#EXTINF:-1 radio="true",UNSERDING
+http://liveradio.sr.de/sr/ud/mp3/128/stream.mp3
+# V
+# W
+#EXTINF:-1 radio="true",WDR Die Maus
+https://wdr-diemaus-live.icecastssl.wdr.de/wdr/diemaus/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",WDR 2
+http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",WDR 3
+http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
+
+#EXTINF:-1 radio="true",WDR 4
+http://wdr-wdr4-live.icecast.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",,WDR 5
+http://wdr-wdr5-live.icecast.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
+# X
+# Y
+#EXTINF:-1 radio="true",YOU FM
+https://dispatcher.rndfnk.com/hr/youfm/live/mp3/128/stream.mp3
+# Z
+# ETC
+#EXTINF:-1 radio="true",100'5 DAS HITRADIO
+https://stream.dashitradio.de/dashitradio/mp3-128/stream.mp3
+
+#EXTINF:-1 radio="true",105'5 Spreeradio
+http://stream.spreeradio.de/spree-live/mp3-128/konsole
+
+#EXTINF:-1 radio="true",105'5 Spreeradio 80er
+http://stream.spreeradio.de/spree-80er/mp3-128/konsole
+
+#EXTINF:-1 radio="true",105'5 Spreeradio Love
+http://stream.spreeradio.de/spree-love/mp3-128/konsole
+
+#EXTINF:-1 radio="true",105'5 Spreeradio Rock
+http://stream.spreeradio.de/spree-rock/mp3-128/konsole
+
+#EXTINF:-1 radio="true",105'5 Spreeradio Weihnachtsradio
+http://stream.spreeradio.de/spree-event/mp3-128/konsole
+
+#EXTINF:-1 radio="true",1LIVE
+http://wdr-1live-live.icecast.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",1LIVE diggi
+http://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3
+
+#EXTINF:-1 radio="true",89.0 RTL
+http://stream.89.0rtl.de/live/mp3-256/direktlinkHP
+# #######END OF FILE######## #

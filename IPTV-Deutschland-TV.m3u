@@ -1,0 +1,348 @@
+# #######START OF FILE######## #
+#EXTM3U
+# A
+#EXTINF:-1,ARD Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+
+#EXTINF:-1,ARD Tagesschau24
+https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8
+
+#EXTINF:-1,ARD ONE
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+
+#EXTINF:-1,ARD Alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+#EXTINF:-1,ARD Event 2
+https://ardevent2.akamaized.net/hls/live/681512/ardevent2_geo/master.m3u8
+
+#EXTINF:-1,ARD SR
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+
+#EXTINF:-1,ARD ARTE
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
+
+#EXTINF:-1,ARD PHOENIX
+http://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+
+#EXTINF:-1,ARD 3Sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+
+#EXTINF:-1,Deutsche Welle (RU)
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
+
+#EXTINF:-1,Deutsche Welle (EN)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1,ARD RadioBremen
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+
+#EXTINF:-1,ARD SWR Baden-Württemberg
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+
+#EXTINF:-1,ARD SWR Rheinland-Pfalz
+https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
+
+#EXTINF:-1,ARD Bayern Nord
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+
+#EXTINF:-1,ARD Bayern Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+
+#EXTINF:-1,ARD HR
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+
+#EXTINF:-1,ARD MDR Sachsen
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+
+#EXTINF:-1,ARD MDR Sachsen-Anhalt
+https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8
+
+#EXTINF:-1,ARD MDR Thüringen
+https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8
+
+#EXTINF:-1,ARD NDR Niedersachsen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+
+#EXTINF:-1,ARD NDR Mecklenburg-Vorpommern
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+
+#EXTINF:-1,ARD NDR Hamburg
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+
+#EXTINF:-1,ARD NDR Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+
+#EXTINF:-1,ARD RBB Berlin
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+
+#EXTINF:-1,ARD RBB Brandenburg
+https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+
+#EXTINF:-1,ARD WDR (Köln)
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR aachen
+https://wdr-live.ard-mcdn.de/wdr/aachen/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR bielefeld (Ostwestfalen)
+https://wdr-live.ard-mcdn.de/wdr/bielefeld/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Bonn
+https://wdr-live.ard-mcdn.de/wdr/bonn/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Dortmund
+https://wdr-live.ard-mcdn.de/wdr/dortmund/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Düsseldorf
+https://wdr-live.ard-mcdn.de/wdr/duesseldorf/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Duisburg
+https://wdr-live.ard-mcdn.de/wdr/duisburg/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Essen (Ruhr)
+https://wdr-live.ard-mcdn.de/wdr/Essen/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Münster (Land)
+https://wdr-live.ard-mcdn.de/wdr/muensterland/hls/de/master.m3u8
+
+#EXTINF:-1,ARD WDR Siegen (Südwestfalen)
+https://wdr-live.ard-mcdn.de/wdr/siegen/hls/de/master.
+
+#EXTINF:-1,ARD WDR Wuppertal (Bergisches Land)
+https://wdr-live.ard-mcdn.de/wdr/wuppertal/hls/de/master.m3u8
+
+#EXTINF:-1,a.tv
+https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist.m3u8
+
+#EXTINF:-1,ALEX Berlin
+https://alex-stream.rosebud-media.de/live/alexlivetv40.smil/playlist.m3u8
+
+#EXTINF:-1,allgäu.tv
+https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.
+
+#EXTINF:-1,ANIXE HD
+https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
+# B
+#EXTINF:-1,Bibel TV
+https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
+
+#EXTINF:-1,Bibel TV Impuls
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
+
+#EXTINF:-1,Bibel TV Musik
+http://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+
+#EXTINF:-1,Bild
+https://bild.personalstream.tv/v1/master.m3u8
+
+#EXTINF:-1,Bild Auto
+https://auto-bild.personalstream.tv/v1/bildde/master.m3u8
+
+#EXTINF:-1,Bild SPORT
+https://sport-bild.personalstream.tv/v1/bildde/master.m3u8
+# C
+#EXTINF:-1,Chemnitz Fernsehen
+https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
+# D
+#EXTINF:-1,DASDING-VisualRadio
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
+
+#EXTINF:-1,Deutsches Musik Fernsehen
+https://streaming.magenta-musik-360.de/csm/573871/magentamusik2/index.m3u8
+
+#EXTINF:-1,Dresden Fernsehen
+https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
+
+#EXTINF:-1,DF1 HD
+https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/index.m3u8
+
+#EXTINF:-1,Dokusat
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+
+#EXTINF:-1,DELUXE MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1,DELUXE MUSIC DANCE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+
+#EXTINF:-1,DELUXE MUSIC RAP
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+# E
+#EXTINF:-1,EWTN katholisches TV
+https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
+# F
+#EXTINF:-1,Folx TV
+https://serve-first.folxplay.tv/folx/ch-4/master.m3u8
+
+#EXTINF:-1,Franken Fernsehen
+https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8
+# G
+# H
+# I
+# J
+# K
+#EXTINF:-1,kika
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+
+#EXTINF:-1,KabelJournal
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
+
+#EXTINF:-1,K-TV
+https://streamcdnf34-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8
+
+#EXTINF:-1,Franken Fernsehen
+https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8
+# L
+#EXTINF:-1,L-TV
+https://live2.telvi.de/hls/l-tv_s1.m3u8
+
+#EXTINF:-1,Leipzig Fernsehen
+https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
+
+#EXTINF:-1,Lilo.TV
+https://lilo.iptv-playoutcenter.de/lilo/lilo-sat1/playlist.m3u8
+# M
+#EXTINF:-1,MDR+ 1
+https://mdrevent1wwhls.akamaized.net/hls/live/2025205/mdrevent1ww/master.m3u8
+
+#EXTINF:-1,MDR+ 2
+https://mdrevent2wwhls.akamaized.net/hls/live/2025367/mdrevent2ww/master.m3u8
+
+#EXTINF:-1,MDR+ 3
+https://mdrevent3wwhls.akamaized.net/hls/live/2025368/mdrevent3ww/master.m3u8
+
+#EXTINF:-1,MDR+ 5
+https://mdrevent5wwhls.akamaized.net/hls/live/2025370/mdrevent5ww/master.m3u8
+
+#EXTINF:-1,münchen.tv
+https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
+
+#EXTINF:-1,More than Sports
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+# N
+#EXTINF:-1,noa4 Hamburg HD
+https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+
+#EXTINF:-1,noa4 Norderstedt HD
+https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
+
+#EXTINF:-1,NRWision HD
+https://fms.nrwision.de/live/livestreamHD.stream_source/chunklist.m3u8
+
+#EXTINF:-1,NDR 1 Radio MV-VisualRadio
+https://ndrvisualradiohls.akamaized.net/hls/live/2018951/ndrvr_mv_ndr1/master.m3u8
+# O
+#EXTINF:-1,OK4 (Adenau Andernach Koblenz Neuwied)
+https://s.ok54.de/abr_ok4/live/playlist.m3u8
+
+#EXTINF:-1,OK54 (Trier)
+https://s.ok54.de/ott/webstream/tv/webstream_720p/chunks.m3u8
+
+#EXTINF:-1,OK Kaiserslautern
+https://s.ok54.de/abr_okkl/webstream/playlist.m3u8
+
+#EXTINF:-1,OK Kiel
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+
+#EXTINF:-1,OK Rhein-Main (Offenbach Frankfurt)
+https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
+
+#EXTINF:-1,OK Stendal
+http://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:ok-stendal_high/playlist.m3u8
+
+#EXTINF:-1,OK Wernigerode
+http://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:ok-wernigerode_high/playlist.m3u8
+
+#EXTINF:-1,OK naheTV (Idar-Oberstein)
+https://s.ok54.de/abr_nahetv/webstream/playlist.m3u8
+
+#EXTINF:-1,OK RheinLokal (Worms)
+https://s.ok54.de/abr_rheinlokal/webstream/playlist.m3u8
+
+#EXTINF:-1,OK Suedwestpfalz
+https://s.ok54.de/abr_okswp/webstream/playlist.m3u8
+
+#EXTINF:-1,OK Weinstraße (Neustadt)
+https://s.ok54.de/abr_okwstr/live/playlist.m3u8
+
+#EXTINF:-1,OK Flensburg
+https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
+
+#EXTINF:-1,OK Merseburg-Querfurt
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-merseburg_high/playlist.m3u8
+
+#EXTINF:-1,OK Dessau
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-dessau_high/playlist.m3u8
+
+#EXTINF:-1,OK Magdeburg
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-magdeburg_high/playlist.m3u8
+
+#EXTINF:-1,OK Salzwedel
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-salzwedel_high/playlist.m3u8
+
+#EXTINF:-1,Oberpfalz TV
+https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
+
+#EXTINF:-1,Okto
+https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
+
+#EXTINF:-1,one HD
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+# P
+#EXTINF:-1,Panoramabilder
+https://brevent.akamaized.net/hls/live/2028222/event_05/master.m3u8
+# Q
+# R
+#EXTINF:-1,Radio Bremen TV HD
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+
+#EXTINF:-1,RTV (AT)
+http://iptv.rtv-ooe.at/stream.m3u8
+# S
+#EXTINF:-1,SWR3-VisualRadio
+https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
+
+#EXTINF:-1,SonnenklarTV HD
+http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
+# T
+#EXTINF:-1,tv.ingolstadt
+https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
+
+#EXTINF:-1,TV Würzburg
+https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8
+
+#EXTINF:-1,TVA
+https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
+
+#EXTINF:-1,TVO
+https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8
+
+#EXTINF:-1,Tide TV
+https://h058.video-stream-hosting.de/tide-live/_definst_/smil:livestream.smil/playlist.m3u8
+# U
+# V
+# W
+#EXTINF:-1,Welt der Wunder
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+
+#EXTINF:-1,WELT
+https://welt.personalstream.tv/v1/master.m3u8
+
+#EXTINF:-1,W24 TV
+https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
+# X
+# Y
+# Z
+#EXTINF:-1,ZDF
+http://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
+
+#EXTINF:-1,ZDF neo
+http://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
+
+#EXTINF:-1,ZDFinfo
+http://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
+# ETC
+#EXTINF:-1,Ö3-VisualRadio
+https://studiocam-oe3.mdn.ors.at/out/u/studiocam_oe3/q6a/manifest.m3u8
+# #######END OF FILE######## #
