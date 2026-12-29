@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/Mr-the-beginner/German_IPTV_Ultimate/main/IPTV
 
 For Radio =
 ```
-https://raw.githubusercontent.com/Mr-the-beginner/German_IPTV_Ultimate/IPTV-Deutschland-Radio.m3u
+https://raw.githubusercontent.com/Mr-the-beginner/German_IPTV_Ultimate/main/IPTV-Deutschland-Radio.m3u
 ```
 
 
